@@ -49,12 +49,64 @@
                 </div>
             </section>
 
+
+
+
+
+
+
             <div class="section-heading">
                 <h2>Sample work</h2>
             </div>
 
+
             <article class="project-card">
-                <h3>AI Agent: A Chatbot Created Using Mistral LLM and Three Tools</h3>
+                <h3>Document Intelligence Agent: A Document Processing Agent With Three Tools</h3>
+                    <div class="media-gallery">
+                        <div class="media-frame">
+                            <img src="assets/videos/demo_doc_intel.gif" alt="Sample Run GIF">
+                        </div>
+                    </div>
+
+                    <p>
+                        Agentic field extraction from documents. Give it a PDF or an image and the name of a field
+                    ("invoice number", "total amount due", ...). An LLM agent decides how to read the document
+                    (pypdf for digital PDFs, Tesseract OCR for scans and photos), finds the field, and returns
+                    the value with a verbatim evidence quote that is checked against the extracted text.
+                    </p>
+
+                <div class="link-row">
+                    <a class="button" href="https://github.com/YJonmo/document_intelligence_agent/" target="_blank" rel="noopener noreferrer">GitHub Link</a>
+                </div>
+            </article>
+
+
+            <article class="project-card">
+                <h3>Agentic RAG Router: A Router with Vector and Graph Search Capabilities</h3>
+                <div class="media-gallery">
+                    <div class="media-frame iframe-container">
+                        <iframe 
+                            src="https://yjonmo.github.io/agentic_graph_rag/Agentic%20RAG%20Router.html" 
+                            title="Agentic RAG Router Prototype Plan"
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+
+                <p>
+                    A LangGraph agent that classifies questions and routes them to vector search, graph search, or both, with a self-grading retry loop.
+                </p>
+
+                <div class="link-row">
+                    <a class="button" href="https://yjonmo.github.io/agentic_graph_rag/Agentic%20RAG%20Router.html" target="_blank" rel="noopener noreferrer">Open Full Page</a>
+                    <a class="button" href="https://github.com/YJonmo/agentic_graph_rag" target="_blank" rel="noopener noreferrer">GitHub Link</a>
+                </div>
+            </article>
+
+
+
+            <article class="project-card">
+                <h3>Agent Chatbot: A Chatbot With Three Tools</h3>
 
                 <div class="media-gallery two-up">
                     <div class="media-frame">
@@ -66,12 +118,12 @@
                 </div>
 
                 <p>
-                    An example of building an AI agent that uses the Mistral generative model together with three
+                    An example of building a chatbot agent that uses the Mixtral LLM together with three
                     tools: Wikipedia search, a calculator, and a Convolutional Neural Network (CNN) for image classification.
                 </p>
 
                 <div class="link-row">
-                    <a class="button" href="https://github.com/YJonmo/AI_agent/" target="_blank" rel="noopener noreferrer">AI Agent</a>
+                    <a class="button" href="https://github.com/YJonmo/AI_agent/" target="_blank" rel="noopener noreferrer">GitHub Link</a>
                 </div>
             </article>
 
